@@ -25,7 +25,7 @@ To open an issue:
 
 We review issues regularly!
 
----
+--
 
 ## 💬 Community & Discussions
 
