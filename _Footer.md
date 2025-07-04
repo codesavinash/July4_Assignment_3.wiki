@@ -1,1 +1,1 @@
-@copy; 2025 codesavinash, all rightsb reserved.
+@copy; 2025 codesavinash, all rights reserved.
