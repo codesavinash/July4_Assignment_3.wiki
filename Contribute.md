@@ -3,7 +3,7 @@
 Thank you for considering a contribution to **BudgetBuddy**!  
 We welcome all kinds of help — whether it’s fixing bugs, adding features, improving UI, or writing docs. Here's how you can get involved:
 
----
+--
 
 ## 🧑‍💻 Step-by-Step: Contribute Code
 
