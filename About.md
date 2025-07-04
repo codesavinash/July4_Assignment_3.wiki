@@ -51,7 +51,7 @@ Here’s what powers BudgetBuddy under the hood:
 | LocalStorage | Save data in browser |
 | GitHub Pages | Hosting & deployment |
 
----
+--
 
 ## ⚙️ Quick Installation
 
