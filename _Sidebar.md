@@ -1,4 +1,4 @@
 * code
 * sleep
 * repeat
-* Don't forget to have fun 🤩
+* But don't forget to have fun 🤩
