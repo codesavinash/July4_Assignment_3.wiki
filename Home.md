@@ -18,7 +18,7 @@ BudgetBuddy is built for individuals, students, and small households who want a 
 4. [Credits](#credits)
 5. [License](#license)
 
----
+--
 
 ## ⚙️ Installation
 
