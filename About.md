@@ -60,5 +60,6 @@ Refer to the [Home](Home) page for detailed instructions.
 In short:
 ```bash
 git clone https://github.com/codesavinash/July4_Assignment_3.git
+
 cd July4_Assignment_3
 open index.html
